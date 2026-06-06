@@ -1,0 +1,90 @@
+{
+  "business": {
+    "name": "Reach Rockwall",
+    "url": "https://reachrockwall.net/",
+    "location": "Rockwall, TX",
+    "type": "church",
+    "email": "connect@reachrockwall.net",
+    "social": {
+      "instagram": "@reachrockwall",
+      "facebook": "Reach Rockwall",
+      "twitter": "@reachrockwall"
+    }
+  },
+  "pipeline": {
+    "extracted": "2026-06-06",
+    "redesigned": "2026-06-06",
+    "version": "1.0.0"
+  },
+  "scores": {
+    "original": 38,
+    "redesign": 88,
+    "delta": 50,
+    "breakdown": {
+      "visual_design":        { "original": 5,  "redesign": 18, "max": 20 },
+      "hierarchy_ctas":       { "original": 6,  "redesign": 17, "max": 20 },
+      "mobile_readiness":     { "original": 7,  "redesign": 13, "max": 15 },
+      "brand_differentiation":{ "original": 4,  "redesign": 14, "max": 15 },
+      "content_organization": { "original": 10, "redesign": 16, "max": 20 },
+      "micro_interactions":   { "original": 1,  "redesign": 8,  "max": 10 }
+    }
+  },
+  "design": {
+    "direction": "Bold & Missional",
+    "theme": "dark",
+    "colors": {
+      "primary": "#001e3b",
+      "primary_deep": "#001228",
+      "accent": "#ff9a27",
+      "accent_dark": "#e67b00",
+      "text": "#f0ece6",
+      "text_muted": "#7a90a4"
+    },
+    "typography": {
+      "display": "Oswald",
+      "display_weights": [600, 700],
+      "body": "Barlow",
+      "body_weights": [300, 400, 600]
+    },
+    "photo_treatment": "grayscale + dark overlay",
+    "differentiator_vs": "Cornerstone Rockwall — dark navy vs their white/minimal"
+  },
+  "sections": [
+    "sticky-nav",
+    "hero-full-bleed-dark",
+    "action-cards-3col",
+    "sunday-strip-amber",
+    "about-mission-2col",
+    "im-new-4step-detail",
+    "programs-grid-3col",
+    "latest-sermon-2col",
+    "connect-email-signup",
+    "footer"
+  ],
+  "features": {
+    "hero_entrance_animation": true,
+    "nav_scroll_opacity": true,
+    "intersection_observer_scroll_reveal": true,
+    "staggered_reveal_delays": true,
+    "hover_lifts_cards": true,
+    "bw_photo_treatment": true,
+    "email_newsletter_form": true,
+    "im_new_pathway": true,
+    "sermon_video_preview": true,
+    "responsive_breakpoints": [768, 1024],
+    "reduced_motion_support": true
+  },
+  "references": [
+    { "url": "https://www.newlifechurch.ca/", "notes": "b&w photos and functionality" },
+    { "url": "https://www.316cc.org/", "notes": "simple, full of info at a glance — I'm New/Watch/Give CTAs" },
+    { "url": "https://nccoregon.com/", "notes": "functionality and feel" },
+    { "url": "https://www.cornerstonerockwall.com/", "notes": "local competitor — intentionally differentiated" }
+  ],
+  "files": {
+    "original": "original.md",
+    "new_design": "new_design.md",
+    "comparison": "comparison.md",
+    "metadata": "metadata.json",
+    "preview": "preview.html"
+  }
+}
